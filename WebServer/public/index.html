@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unity Variable Monitor</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Variable Monitor <span>Unity · read-only</span></h1>
+    <p id="connection" role="status">Connecting to local server…</p>
+  </header>
+  <main>
+    <div class="toolbar">
+      <label>Session <select id="sessions"><option value="">Waiting for Unity…</option></select></label>
+      <label class="search">Search <input id="search" type="search" placeholder="Object, component, member, or value" autocomplete="off"></label>
+      <button id="favorites-only" type="button" aria-pressed="false">Favorites only (0)</button>
+      <button id="clear-favorites" type="button" title="Clear all favorites for all projects in this browser" disabled>Clear favorites</button>
+      <button id="expand" type="button">Expand all</button>
+      <button id="collapse" type="button">Collapse all</button>
+    </div>
+    <p id="favorites-status" class="footnote" role="status">Click ☆ beside a variable to favorite it. Favorites are saved in this browser.</p>
+    <p id="sample" role="status">Start the viewer, attach an annotated script to a GameObject, and enter Play mode.</p>
+    <p id="warning" role="status"></p>
+    <div id="tree"></div>
+    <p class="footnote">Samples normally arrive every 500 ms. No recent samples can mean Unity is paused, stopped, or disconnected. Live values are kept in memory only; favorites are saved in this browser.</p>
+  </main>
+</body>
+</html>

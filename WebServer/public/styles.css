@@ -1,0 +1,33 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #15191f; color: #e3e8ef; }
+body { margin: 0; }
+header { padding: 1rem 2rem; background: #202630; border-bottom: 1px solid #394353; }
+h1 { margin: 0; font-size: 1.4rem; }
+h1 span { color: #9cacc1; font-size: .85rem; font-weight: normal; margin-left: .6rem; }
+header p { margin-bottom: 0; }
+main { padding: 1.2rem 2rem; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: .8rem; }
+label { display: grid; gap: .3rem; font-size: .85rem; }
+.search { flex: 1; min-width: 14rem; }
+input, select, button { background: #242d39; color: inherit; border: 1px solid #526079; border-radius: 4px; padding: .55rem; font: inherit; }
+select { max-width: 32rem; }
+button { cursor: pointer; }
+button:hover { background: #344158; }
+button:disabled { cursor: default; opacity: .5; }
+button:focus-visible { outline: 2px solid #8edbc3; outline-offset: 2px; }
+#favorites-only[aria-pressed="true"] { background: #46572d; border-color: #bed58a; }
+.favorite-button { margin-left: .65rem; padding: .05rem .4rem; border-color: transparent; background: transparent; color: #a4b1c3; font-size: 1.05rem; vertical-align: middle; }
+.favorite-button.is-favorite { color: #ffda7a; }
+#favorites-status { margin-top: .75rem; margin-bottom: .75rem; }
+#sample, .footnote { color: #a4b1c3; font-size: .85rem; }
+#warning { color: #ffd18a; white-space: pre-wrap; }
+details { padding: .2rem 0 .2rem .9rem; border-left: 1px solid #344051; }
+#tree > details { margin-bottom: .8rem; }
+summary { cursor: pointer; padding: .25rem; overflow-wrap: anywhere; }
+.leaf { margin: .15rem 0 .15rem 1rem; padding: .3rem; overflow-wrap: anywhere; white-space: pre-wrap; }
+.label { font-weight: 600; }
+.type { color: #94a8c1; font-size: .8rem; margin-left: .65rem; }
+.value { color: #8edbc3; font-family: ui-monospace, monospace; margin-left: .7rem; }
+.error, .truncated { color: #ffbd82; }
+.changed { background: #46572d; border-radius: 3px; }
+.stale { color: #ffd18a !important; }
+.footnote { margin-top: 2rem; }
