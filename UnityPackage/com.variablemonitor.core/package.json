@@ -1,0 +1,12 @@
+{
+  "name": "com.variablemonitor.core",
+  "version": "0.2.1",
+  "displayName": "External Variable Monitor",
+  "description": "Read-only attribute-based monitoring in a local browser.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0"
+  }
+}

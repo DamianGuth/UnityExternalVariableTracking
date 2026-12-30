@@ -1,0 +1,6 @@
+{
+  "name": "VariableMonitor.Editor",
+  "rootNamespace": "VariableMonitor.Editor",
+  "references": ["VariableMonitor.Runtime"],
+  "includePlatforms": ["Editor"]
+}

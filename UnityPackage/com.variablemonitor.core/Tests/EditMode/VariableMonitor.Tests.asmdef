@@ -1,0 +1,6 @@
+{
+  "name": "VariableMonitor.Tests",
+  "references": ["VariableMonitor.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}
